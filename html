@@ -1,0 +1,567 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Firdavs Kabob Denov — mazali kaboblar va milliy taomlar. Menyumiz bilan tanishing va buyurtma bering.">
+
+    <meta name="theme-color" content="#11100e">
+
+    <title>Firdavs Kabob | Denov</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">FK</span>
+
+                <span class="logo-text">
+                    <strong>FIRDAVS</strong>
+                    <small>KABOB · DENOV</small>
+                </span>
+            </a>
+
+            <nav class="navbar" id="navbar">
+
+                <a href="#home">Bosh sahifa</a>
+
+                <a href="#about">Biz haqimizda</a>
+
+                <a href="#menu">Menyu</a>
+
+                <a href="#order">Buyurtma</a>
+
+                <a href="#contact">Aloqa</a>
+
+            </nav>
+
+            <a href="#menu" class="header-btn">
+                Menyu bilan tanishish
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Menyuni ochish"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="container">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+                        DENOV SHAHRIDAGI MAZALI TA'M
+                    </span>
+
+                    <h1>
+                        Haqiqiy ta'm,
+                        <span>haqiqiy kabob!</span>
+                    </h1>
+
+                    <p>
+                        Firdavs Kabob — mazali taomlar,
+                        yoqimli muhit va unutilmas ta'm
+                        sari taklif qilamiz.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#menu" class="btn btn-primary">
+                            Menyuni ko'rish
+                        </a>
+
+                        <a href="#about" class="btn btn-secondary">
+                            Biz haqimizda
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-image">
+
+                    <!-- Keyinchalik bu joyga asosiy taom rasmini qo'yamiz -->
+
+                    <div class="hero-image-placeholder">
+                        <span>FIRDAVS KABOB</span>
+                        <strong>PREMIUM TASTE</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURES ================= -->
+
+        <section class="features">
+
+            <div class="container">
+
+                <div class="feature-item">
+
+                    <span class="feature-icon">🔥</span>
+
+                    <h3>Yangi tayyorlangan</h3>
+
+                    <p>Taomlar buyurtma asosida tayyorlanadi.</p>
+
+                </div>
+
+                <div class="feature-item">
+
+                    <span class="feature-icon">🍖</span>
+
+                    <h3>To'yimli ta'm</h3>
+
+                    <p>Turli xil mazali taomlar.</p>
+
+                </div>
+
+                <div class="feature-item">
+
+                    <span class="feature-icon">🛵</span>
+
+                    <h3>Qulay buyurtma</h3>
+
+                    <p>Onlayn buyurtma berish imkoniyati.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section class="about section" id="about">
+
+            <div class="container">
+
+                <div class="about-image">
+
+                    <div class="about-image-placeholder">
+                        FIRDAVS KABOB
+                    </div>
+
+                </div>
+
+                <div class="about-content">
+
+                    <span class="section-label">
+                        BIZ HAQIMIZDA
+                    </span>
+
+                    <h2>
+                        Mazali taomlar,
+                        yoqimli lahzalar!
+                    </h2>
+
+                    <p>
+                        Firdavs Kabob — Denovdagi restoran.
+                        Saytimiz orqali taomlarimiz bilan
+                        tanishishingiz va qulay tarzda
+                        buyurtma berishingiz mumkin.
+                    </p>
+
+                    <a href="#menu" class="btn btn-primary">
+                        Menyuni ko'rish
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MENU SECTION ================= -->
+
+        <section class="menu-section section" id="menu">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        BIZNING MENYU
+                    </span>
+
+                    <h2>
+                        Sevimli taomingizni tanlang
+                    </h2>
+
+                    <p>
+                        Menyudan o'zingizga yoqqan taomni tanlang.
+                    </p>
+
+                </div>
+
+
+                <!-- MENU CATEGORIES -->
+
+                <div class="menu-categories">
+
+                    <button class="category-btn active" data-category="all">
+                        Barchasi
+                    </button>
+
+                    <button class="category-btn" data-category="kabob">
+                        Kaboblar
+                    </button>
+
+                    <button class="category-btn" data-category="milliy">
+                        Milliy taomlar
+                    </button>
+
+                    <button class="category-btn" data-category="ichimlik">
+                        Ichimliklar
+                    </button>
+
+                </div>
+
+
+                <!-- MENU PRODUCTS -->
+
+                <div class="products-grid" id="productsGrid">
+
+
+                    <!-- PRODUCT 1 -->
+
+                    <article class="product-card" data-category="kabob">
+
+                        <div class="product-image">
+                            <span>Taom rasmi</span>
+                        </div>
+
+                        <div class="product-content">
+
+                            <span class="product-category">
+                                KABOBLAR
+                            </span>
+
+                            <h3>Mol go'shtli kabob</h3>
+
+                            <p>
+                                Mol go'shtidan tayyorlangan mazali kabob.
+                            </p>
+
+                            <div class="product-footer">
+
+                                <span class="product-price">
+                                    Narx kiritiladi
+                                </span>
+
+                                <button
+                                    class="add-to-cart"
+                                    type="button"
+                                    data-product="1"
+                                >
+                                    +
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUCT 2 -->
+
+                    <article class="product-card" data-category="kabob">
+
+                        <div class="product-image">
+                            <span>Taom rasmi</span>
+                        </div>
+
+                        <div class="product-content">
+
+                            <span class="product-category">
+                                KABOBLAR
+                            </span>
+
+                            <h3>Qo'y go'shtli kabob</h3>
+
+                            <p>
+                                Qo'y go'shtidan tayyorlangan kabob.
+                            </p>
+
+                            <div class="product-footer">
+
+                                <span class="product-price">
+                                    Narx kiritiladi
+                                </span>
+
+                                <button
+                                    class="add-to-cart"
+                                    type="button"
+                                    data-product="2"
+                                >
+                                    +
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUCT 3 -->
+
+                    <article class="product-card" data-category="milliy">
+
+                        <div class="product-image">
+                            <span>Taom rasmi</span>
+                        </div>
+
+                        <div class="product-content">
+
+                            <span class="product-category">
+                                MILLIY TAOMLAR
+                            </span>
+
+                            <h3>Osh</h3>
+
+                            <p>
+                                Milliy uslubdagi an'anaviy taom.
+                            </p>
+
+                            <div class="product-footer">
+
+                                <span class="product-price">
+                                    Narx kiritiladi
+                                </span>
+
+                                <button
+                                    class="add-to-cart"
+                                    type="button"
+                                    data-product="3"
+                                >
+                                    +
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUCT 4 -->
+
+                    <article class="product-card" data-category="ichimlik">
+
+                        <div class="product-image">
+                            <span>Ichimlik rasmi</span>
+                        </div>
+
+                        <div class="product-content">
+
+                            <span class="product-category">
+                                ICHIMLIKLAR
+                            </span>
+
+                            <h3>Salqin ichimlik</h3>
+
+                            <p>
+                                Menyudagi salqin ichimliklar.
+                            </p>
+
+                            <div class="product-footer">
+
+                                <span class="product-price">
+                                    Narx kiritiladi
+                                </span>
+
+                                <button
+                                    class="add-to-cart"
+                                    type="button"
+                                    data-product="4"
+                                >
+                                    +
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="menu-note">
+                    Eslatma: bu hozircha namunaviy menyu.
+                    Taomlar, rasmlar va haqiqiy narxlarni
+                    restoran ma'lumotlariga qarab to'ldiramiz.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ORDER SECTION ================= -->
+
+        <section class="order-section section" id="order">
+
+            <div class="container">
+
+                <div class="order-content">
+
+                    <span class="section-label">
+                        ONLAYN BUYURTMA
+                    </span>
+
+                    <h2>
+                        Sevimli taomingizni
+                        hoziroq buyurtma qiling!
+                    </h2>
+
+                    <p>
+                        Menyuni tanlang, savatchaga qo'shing
+                        va buyurtmangizni yuboring.
+                    </p>
+
+                    <a href="#menu" class="btn btn-primary">
+                        Buyurtma berish
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+
+        <section class="contact-section section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        BIZ BILAN BOG'LANING
+                    </span>
+
+                    <h2>
+                        Biz bilan aloqada bo'ling
+                    </h2>
+
+                    <p>
+                        Savollaringiz bo'lsa, bizga murojaat qiling.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+                    <div class="contact-card">
+
+                        <span>📍</span>
+
+                        <h3>Manzil</h3>
+
+                        <p>Denov shahri, manzil kiritiladi</p>
+
+                    </div>
+
+
+                    <div class="contact-card">
+
+                        <span>📞</span>
+
+                        <h3>Telefon</h3>
+
+                        <p>Telefon raqami kiritiladi</p>
+
+                    </div>
+
+
+                    <div class="contact-card">
+
+                        <span>🕒</span>
+
+                        <h3>Ish vaqti</h3>
+
+                        <p>Ish vaqti kiritiladi</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <a href="#home" class="logo">
+
+                <span class="logo-icon">FK</span>
+
+                <span class="logo-text">
+                    <strong>FIRDAVS</strong>
+                    <small>KABOB · DENOV</small>
+                </span>
+
+            </a>
+
+            <p>
+                © 2026 Firdavs Kabob. Barcha huquqlar himoyalangan.
+            </p>
+
+            <a href="#home" class="back-to-top">
+                ↑ Yuqoriga
+            </a>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>
